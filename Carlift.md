@@ -1,5 +1,3 @@
-# Carlift
-
 1. Place the Carlift with its Kit.
 1. Connect a Cable Reel to it (Power source required!)
 1. Attach the Notebook to it.
