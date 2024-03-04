@@ -53,14 +53,11 @@ XmasStockingsMaxGiftsAmount: 7, Integer ---> Maximum amount of items to spawn wh
 ChristmasDay: 24, Integer ---> Actual Day of Christmas (Be aware that this will check for REAL SERVER TIME, not ingame time!)
 ```
 ```c
-
+XmasTreeGifts: array ---> Classnames of items to spawn INSIDE Giftboxes on Christmas Day. Each Giftbox will pick 1 random item.
 ```
 ```c
-
+XmasStockingsGifts: array ---> Classnames of items to spawn after player opens a Xmas Stockings
 ```
 ```c
-
-```
-```c
-
+XmasCalendarsGifts: array ---> Classnames of items to spawn after player opens a Xmas Calendar Door (Spawns only one each day)
 ```
