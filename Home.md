@@ -18,7 +18,7 @@
 * Small Plastic Sheets = Pliers + any plastic item
 
 ### json file for Server Owners:
-
+```json
 {
     "RepairStationRepairedHealth": 1,
     "WeaponCleanerRepairedHealth": 0,
@@ -95,38 +95,42 @@
         ]
     }
 }
+```
 
+**Note: In order to use Coffee as a liquid you will need:**
 
-Note: In order to use Coffee as a liquid you will need: [https://steamcommunity.com/sharedfiles/filedetails/?id=2921783686](steam://openurl/https://steamcommunity.com/sharedfiles/filedetails/?id=2921783686)
+[RaG Liquid Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2921783686)
 
-For more logs in CF-Cloud ---> [https://steamcommunity.com/sharedfiles/filedetails/?id=2943528928](steam://openurl/https://steamcommunity.com/sharedfiles/filedetails/?id=2943528928)
+**For more logs in CF-Cloud:**
 
-Info and Troubleshooting
+[RaG Baseitems Extended Logging](https://steamcommunity.com/sharedfiles/filedetails/?id=2943528928)
 
-If you encounter issues with placing items, make sure to:
+## Info and Troubleshooting
+
+**If you encounter issues with placing items, make sure to:**
 
 1. Open your serverDZ.cfg and make sure you have "enableCfgGameplayFile = 1"
-2. Open your "cfggameplay.json".
-3. Under the Category "HologramData" make sure that collision and clipping checks are disabled.
+1. Open your "cfggameplay.json".
+1. Under the Category "HologramData" make sure that collision and clipping checks are disabled.
 
-Donations
+## Donations
 
-If you want to support me: [Ko-fi](steam://openurl_external/https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fko-fi.com%2Frag_tyson)[ko-fi.com]
+If you want to support me:
 
-Monetization and Repacking
+[Ko-fi](https://ko-fi.com/rag_tyson)
 
-This mod is not allowed to be monetized, repacked or reuploaded.
-However, you are allowed to use this Mod on your approved Monetized Server, as long as this Mod is not part of the Monetization.
+[Patreon](patreon.com/RaGTyson)
 
-read more here: [Monetization](steam://openurl_external/https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.bohemia.net%2Fmonetization)[www.bohemia.net]
+## Monetization and Repacking
 
-Any "Can i repack" questions will be ignored. The Answer is no. Don't even ask.
+**This mod is not allowed to be monetized, repacked or reuploaded.**
+**However, you are allowed to use this Mod on your approved Monetized Server, as long as this Mod is not part of the Monetization.**
 
-For any kind of question join my Discord: [discord.gg/MRfe4c9h3x](steam://openurl_external/https://steamcommunity.com/linkfilter/?u=http%3A%2F%2Fdiscord.gg%2FMRfe4c9h3x)
+read more here: [Monetization](https://www.bohemia.net/monetization)
 
-I do not accept Steam invites.
+Discord Perma Link: [Discord](discord.gg/MRfe4c9h3x)
 
-Credits:
+## Credits:
 
 Thanks to Lugge for general support and simply being awesome.
 Thanks to Creep for teaching and helping me with Modelling and Substance Painter and Modelling the Big Greenhouse.
