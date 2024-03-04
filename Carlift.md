@@ -11,3 +11,6 @@
 1. Once you lowered the Vehicle on the Carlift, the diagnostic becomes obsolete and you have to scan again when lifting.
 
 **Note: Tested Vehicles are all RaG Vehicles + Vanilla. In some cases, if Damagesystems are not properly configured, modded Vehicles could cause null pointer errors. I can not guarantee that other modded Vehicles work as intented with the Carlift.**
+
+
+[Carlift showcase Video](https://www.youtube.com/watch?v=XseV4CR7qK8)
