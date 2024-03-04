@@ -8,4 +8,4 @@
 * Meat/Fish smoking process takes ~5 minutes (made it faster for this video only)
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/a7awGeMuwi4?si=I7n6z5cWqHjO3Xdr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[RaG Baseittems Smoker Showcase Video](https://www.youtube.com/watch?v=a7awGeMuwi4)
