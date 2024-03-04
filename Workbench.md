@@ -1,6 +1,6 @@
 ![](https://i.postimg.cc/sxHF2xvV/workbench.png)
 
-# Workbench Crafting
+# Info
 
 **The Workbench comes with its Kit - The Workbench itself doesn't need to be crafted!**
 
