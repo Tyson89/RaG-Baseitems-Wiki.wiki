@@ -16,3 +16,6 @@ Example: If you attached a Weapon to its Weapon slot, you can not attach a Pisto
 * If the Item attached or in its Cargo is valid (valid = can be repaired and is either worn, damaged or badly damaged), then
 * Start the Cleaning process
 * As a result your attached Gun will be pristine and the Solvent and Patches will loose some quantity.
+
+
+[Weapon Cleaner showcase Video](https://www.youtube.com/watch?v=TpxD-9trzGY)
