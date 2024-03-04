@@ -132,7 +132,7 @@ Discord Perma Link: [Discord](discord.gg/MRfe4c9h3x)
 
 ## Credits:
 
-Thanks to Lugge for general support and simply being awesome.
-Thanks to Creep for teaching and helping me with Modelling and Substance Painter and Modelling the Big Greenhouse.
-Thanks to Helkhiana for allowing me to use parts of MSP scripts.
-Thanks to Spud from DDU for the Gunwall Models.
+* Thanks to Lugge for general support and simply being awesome.
+* Thanks to Creep for teaching and helping me with Modelling and Substance Painter and Modelling the Big Greenhouse.
+* Thanks to Helkhiana for allowing me to use parts of MSP scripts.
+* Thanks to Spud from DDU for the Gunwall Models.
