@@ -17,7 +17,7 @@
 * Small Metal Sheets = Hacksaw + Metal Plate
 * Small Plastic Sheets = Pliers + any plastic item
 
-### json file for Server Owners:
+### JSON file for Server Owners:
 
 ```json
 {
