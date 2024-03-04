@@ -13,7 +13,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 **There are 3 different "Categories" of crates. Small, Medium and Large which need different amounts of the following:**
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Wooden Planks ( Small:4 // Medium: 8 // Large: 16 )
 * Small Metal Sheets ( Small:20 // Medium: 40 // Large: 80 )
@@ -25,7 +25,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 **There are 3 different Colours to craft. Red - Green - Black**
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Metal Sheets - 60
 
@@ -35,7 +35,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 **There are 6 different Plants to craft.**
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Crop/Plant Material (needs to be full quantity!)
 * Plantnarok Seedspack
@@ -44,7 +44,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Fishing Tackle Box
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Plastic Sheets - 50
 
@@ -52,7 +52,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Beachball & Volleyball
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Plastic Sheets - 50
 
@@ -60,7 +60,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Waterbarrel
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Wooden Planks - 16
 * Small Metal Sheets - 80
@@ -70,7 +70,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Flamingo
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Plastic Sheets - 50
 
@@ -78,7 +78,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Wall Painting
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Nails - 20
 * Wooden Planks - 4
@@ -91,7 +91,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Grindstone
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * 32 Stones (The big ones)
 
@@ -99,7 +99,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Trashcan
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Nails - 20
 * Wooden Planks - 4
@@ -108,7 +108,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Watering Can
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Metal Sheets - 60
 
@@ -116,7 +116,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Ammo Cleaner
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Metal Sheets - 40
 * Small Plastic Sheets - 40
@@ -125,7 +125,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Firewood Holder
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Metal Sheets - 100
 
@@ -133,7 +133,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Barrel Furnace
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Metal Sheets - 100
 * Nails - 40
@@ -143,7 +143,7 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Carpets
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Tarp - 4
 
@@ -151,6 +151,6 @@ Everything gets crafted with a Hammer! You will always see the desired result as
 
 # Door Bell
 
-### Requirements to craft:
+**Requirements to craft:**
 
 * Small Metal Sheets - 10
