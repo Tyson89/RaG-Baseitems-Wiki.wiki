@@ -31,6 +31,8 @@
     "EnableTrashcanSound": 1,
     "EnableCarliftNotifications": 1,
     "EnableCraftDecoPumpkin": 1,
+    "EnableDamageCarliftNotebook": 1,
+    "CarliftNotebookDamageAmount": 10.0,
     "WorkbenchCrafting": {
         "EnableCraftFlamingo": 1,
         "EnableCraftFishingBox": 1,
@@ -59,17 +61,18 @@
         "EnableCraftWaterBarrel": 1,
         "EnableCraftPlants": 1,
         "EnableCraftGrindStone": 1,
-        "EnableCraftCarpet": 1
+        "EnableCraftCarpet": 1,
+        "EnableCraftDoorBell": 1
     },
     "Christmas": {
-        "EnableMineChristmasTree": 0,
+        "EnableMineChristmasTree": 1,
         "EnableXmasTreeGifts": 0,
         "XmasTreeMinGiftsAmount": 4,
         "XmasTreeMaxGiftsAmount": 7,
         "XmasStockingsMinGiftsAmount": 4,
         "XmasStockingsMaxGiftsAmount": 8,
-        "ChristmasDay": 24,
-        "ChristmasMonth": 12,
+        "ChristmasDay": 26,
+        "ChristmasMonth": 2,
         "XmasTreeGifts": [
             "Honey",
             "BakedBeansCan",
