@@ -29,6 +29,12 @@ EnableCarliftNotifications: 1,	bool; 0 = false; 1 = true. Should the Player rece
 EnableCraftDecoPumpkin: 1,		bool; 0 = false; 1 = true. Using a PumpkinSeedsPack to craft a Deco Pumpkin.
 ```
 ```c
+EnableDamageCarliftNotebook: 1,		bool; 0 = false; 1 = true. Applies damage to the attached Notebook after each Scan.
+```
+```c
+CarliftNotebookDamageAmount: 10,	float; range 0.0 - 250.0 || Damage amount which will be applied to the attached Notebook.
+```
+```c
 WorkbenchCrafting: array, ---> bool ---> 0 = false; 1 = true.
 ```
 ```c
