@@ -1,9 +1,8 @@
 # Server Setup and Troubleshooting
 
-## Required and optional integrations
+## Required dependency
 
-- Coffee as a liquid requires the [RaG Liquid Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2921783686).
-- Additional CF-Cloud logs are available through [RaG Baseitems Extended Logging](https://steamcommunity.com/sharedfiles/filedetails/?id=2943528928).
+RaG Core is required for RaG Baseitems and all other RaG mods. It includes the Liquid Framework, so a separate Liquid Framework installation is no longer required.
 
 ## Container damage on PVE servers
 

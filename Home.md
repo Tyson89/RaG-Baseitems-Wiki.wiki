@@ -39,10 +39,9 @@ RaG Baseitems adds placeable furniture, storage, workstations, decorations, util
 - **Small metal sheets:** combine a hacksaw with a metal plate.
 - **Small plastic sheets:** combine pliers with any supported plastic item.
 
-## Optional integrations
+## Dependency
 
-- Coffee as a liquid requires the [RaG Liquid Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2921783686).
-- Additional CF-Cloud logs are available through [RaG Baseitems Extended Logging](https://steamcommunity.com/sharedfiles/filedetails/?id=2943528928).
+**RaG Core is required.** It is the shared dependency for all RaG mods and includes the Liquid Framework used by RaG Baseitems.
 
 ## Community and support
 

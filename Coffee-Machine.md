@@ -24,6 +24,6 @@ The selected holder determines whether the machine produces coffee or espresso.
 - Thrown coffee mugs lose their liquid.
 - Coffee cups can be refilled roughly three or four times before they are ruined.
 - Craft a coffee cup from one plastic sheet and one sheet of paper.
-- Coffee as a usable liquid requires the [RaG Liquid Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2921783686).
+- Coffee liquids are provided by RaG Core, which is a required dependency for all RaG mods.
 
 [Watch the Coffee Machine showcase](https://www.youtube.com/watch?v=ysrej_wwv3c)
