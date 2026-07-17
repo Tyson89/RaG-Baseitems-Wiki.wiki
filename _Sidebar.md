@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Server setup and troubleshooting](Server-Setup-and-Troubleshooting)
 - [Server configuration](JSON-File-explanation)
+- [RaG Core configuration](https://github.com/Tyson89/RaG_Core_Wiki/wiki/Server-Configuration)
 
 ### Equipment
 

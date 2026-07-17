@@ -2,7 +2,7 @@
 
 ## Required dependency
 
-RaG Core is required for RaG Baseitems and all other RaG mods. It includes the Liquid Framework, so a separate Liquid Framework installation is no longer required.
+[RaG Core](https://github.com/Tyson89/RaG_Core_Wiki/wiki) is required for RaG Baseitems and all other RaG mods. It includes the Liquid Framework, so a separate Liquid Framework installation is no longer required.
 
 ## Container damage on PVE servers
 

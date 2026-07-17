@@ -1,1 +1,1 @@
-[Home](Home) · [Server setup](Server-Setup-and-Troubleshooting) · [Configuration](JSON-File-explanation) · [Discord](https://discord.gg/MRfe4c9h3x)
+[Home](Home) · [Server setup](Server-Setup-and-Troubleshooting) · [Configuration](JSON-File-explanation) · [RaG Core](https://github.com/Tyson89/RaG_Core_Wiki/wiki/Server-Configuration) · [Discord](https://discord.gg/MRfe4c9h3x)

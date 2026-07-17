@@ -41,7 +41,7 @@ RaG Baseitems adds placeable furniture, storage, workstations, decorations, util
 
 ## Dependency
 
-**RaG Core is required.** It is the shared dependency for all RaG mods and includes the Liquid Framework used by RaG Baseitems.
+**RaG Core is required.** It is the shared dependency for all RaG mods and includes the Liquid Framework used by RaG Baseitems. See the [RaG Core configuration reference](https://github.com/Tyson89/RaG_Core_Wiki/wiki/Server-Configuration) for its logging settings.
 
 ## Community and support
 
