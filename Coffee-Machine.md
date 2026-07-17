@@ -1,19 +1,29 @@
-The Coffee Machine, Grinder and Hutch are getting placed by a Kit.
-After you placed the Coffee Machine, you can take it in Hands and connect it to any Power Source like the Solar Panel or the Power Generator.
+# Coffee Machine
 
-You also need to fill the Coffee Machine with Water (2 Liter Capacity)
+The coffee system includes the Coffee Machine, Grinder, Hutch, Coffee Jar, Portafilter, and drink containers.
 
-Fill the Grinder with Beans and start grinding them. After that, the drawer opens and you can transfer the Ground Coffee to the Coffee Jar to store it.
+## Setup
 
-Take the Portafilter and "combine" it with the Coffee Jar to Fill it.
+1. Place the Coffee Machine, Grinder, and Hutch using their kits.
+2. Pick up the placed Coffee Machine and connect it to a power source, such as a solar panel or power generator.
+3. Fill the Coffee Machine with water. Its capacity is **2 liters**.
 
-You will see that there is actual coffee added to the Portafilter.
+## Grind and brew
 
-Attach the Portafilter either to the "Coffee" or "Espresso" Holder and place any Mug under it and start the Brewing process. Congrats! You got either Coffee or Espresso depending on where you attached it!
+1. Fill the Grinder with coffee beans and start it.
+2. When grinding finishes, transfer the ground coffee from the open drawer into the Coffee Jar.
+3. Combine the Portafilter with the Coffee Jar to fill it.
+4. Attach the Portafilter to either the **Coffee** or **Espresso** holder.
+5. Place a mug beneath the selected holder.
+6. Start the brewing process.
 
-Coffee Mugs will lose their Liquid when thrown.
+The selected holder determines whether the machine produces coffee or espresso.
 
-Coffee Cups can be refilled roughly 3-4 times until they are ruined. You can craft them using a plastic sheet + a paper.
+## Cups and liquids
 
+- Thrown coffee mugs lose their liquid.
+- Coffee cups can be refilled roughly three or four times before they are ruined.
+- Craft a coffee cup from one plastic sheet and one sheet of paper.
+- Coffee as a usable liquid requires the [RaG Liquid Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2921783686).
 
-[Coffee Machine showcase Video](https://www.youtube.com/watch?v=ysrej_wwv3c)
+[Watch the Coffee Machine showcase](https://www.youtube.com/watch?v=ysrej_wwv3c)

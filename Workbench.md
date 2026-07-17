@@ -1,156 +1,49 @@
-![](https://i.postimg.cc/sxHF2xvV/workbench.png)
+# Workbench
 
-# Info
+![RaG Baseitems Workbench](https://i.postimg.cc/sxHF2xvV/workbench.png)
 
-**The Workbench comes with its Kit - The Workbench itself doesn't need to be crafted!**
+The Workbench is placed directly from its kit; the Workbench itself does not need to be crafted. All Workbench recipes use a hammer and display a preview of the result before crafting begins.
 
-Everything gets crafted with a Hammer! You will always see the desired result as a preview before you craft it!
+Server owners can enable or disable individual recipes in the [server configuration](JSON-File-explanation).
 
+## Storage recipes
 
+### Crates
 
+| Size | Wooden planks | Small metal sheets | Nails |
+| --- | ---: | ---: | ---: |
+| Small | 4 | 20 | 20 |
+| Medium | 8 | 40 | 40 |
+| Large | 16 | 80 | 80 |
 
-# Crates
+### Metal ammunition boxes
 
-**There are 3 different "Categories" of crates. Small, Medium and Large which need different amounts of the following:**
+Red, green, and black variants are available.
 
-**Requirements to craft:**
+| Material | Amount |
+| --- | ---: |
+| Small metal sheets | 60 |
 
-* Wooden Planks ( Small:4 // Medium: 8 // Large: 16 )
-* Small Metal Sheets ( Small:20 // Medium: 40 // Large: 80 )
-* Nails ( Small:20 // Medium: 40 // Large: 80 )
+## Utility and decoration recipes
 
+| Result | Requirements |
+| --- | --- |
+| Plants, six variants | One full-quantity crop or plant material and one Plantnarok seed pack |
+| Fishing tackle box | 50 small plastic sheets |
+| Beach ball | 50 small plastic sheets |
+| Volleyball | 50 small plastic sheets |
+| Water barrel | 16 wooden planks, 80 small metal sheets, and 80 nails |
+| Flamingo | 50 small plastic sheets |
+| Wall painting | 20 nails and 4 wooden planks |
+| Grindstone | 32 large stones |
+| Trash can | 20 nails and 4 wooden planks |
+| Watering can | 60 small metal sheets |
+| Ammo Cleaner | 40 small metal sheets and 40 small plastic sheets |
+| Firewood holder | 100 small metal sheets |
+| Barrel furnace | 100 small metal sheets, 40 nails, and 20 wooden planks |
+| Carpet | 4 tarps |
+| Doorbell | 10 small metal sheets |
 
+## Painting and cleaning wall art
 
-# Metal Ammo Boxes
-
-**There are 3 different Colours to craft. Red - Green - Black**
-
-**Requirements to craft:**
-
-* Small Metal Sheets - 60
-
-
-
-# Plants
-
-**There are 6 different Plants to craft.**
-
-**Requirements to craft:**
-
-* Crop/Plant Material (needs to be full quantity!)
-* Plantnarok Seedspack
-
-
-
-# Fishing Tackle Box
-
-**Requirements to craft:**
-
-* Small Plastic Sheets - 50
-
-
-
-# Beachball & Volleyball
-
-**Requirements to craft:**
-
-* Small Plastic Sheets - 50
-
-
-
-# Waterbarrel
-
-**Requirements to craft:**
-
-* Wooden Planks - 16
-* Small Metal Sheets - 80
-* Nails - 80
-
-
-
-# Flamingo
-
-**Requirements to craft:**
-
-* Small Plastic Sheets - 50
-
-
-
-# Wall Painting
-
-**Requirements to craft:**
-
-* Nails - 20
-* Wooden Planks - 4
-
-**To paint and clean the Wallpainting**
-
-![](https://i.postimg.cc/6qPRtsx8/paint.png)
-
-
-
-# Grindstone
-
-**Requirements to craft:**
-
-* 32 Stones (The big ones)
-
-
-
-# Trashcan
-
-**Requirements to craft:**
-
-* Nails - 20
-* Wooden Planks - 4
-
-
-
-# Watering Can
-
-**Requirements to craft:**
-
-* Small Metal Sheets - 60
-
-
-
-# Ammo Cleaner
-
-**Requirements to craft:**
-
-* Small Metal Sheets - 40
-* Small Plastic Sheets - 40
-
-
-
-# Firewood Holder
-
-**Requirements to craft:**
-
-* Small Metal Sheets - 100
-
-
-
-# Barrel Furnace
-
-**Requirements to craft:**
-
-* Small Metal Sheets - 100
-* Nails - 40
-* Planks - 20
-
-
-
-# Carpets
-
-**Requirements to craft:**
-
-* Tarp - 4
-
-
-
-# Door Bell
-
-**Requirements to craft:**
-
-* Small Metal Sheets - 10
+![Painting and cleaning a wall painting](https://i.postimg.cc/6qPRtsx8/paint.png)

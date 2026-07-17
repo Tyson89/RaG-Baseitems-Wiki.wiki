@@ -1,21 +1,30 @@
-The Weapon Cleaner is placed using its Kit.
+# Weapon Cleaner
 
-Once placed, you can either attach a Rifle, a Pistol, or put something inside its Cargo (Magazine for example).
+The Weapon Cleaner repairs weapons, magazines, and other items supported by the vanilla Weapon Cleaning Kit.
 
-What can be repaired? And how do i know if any modded Weapon or Magazine etc can be repaired?
-Simple: If something can be repaired with the Vanilla Weapon Cleaning Kit, then it can also be repaired on the Weapon Cleaner. This way no overrides are needed and no compatibility issues can appear.
+## Compatibility
 
-You can only clean 1 Item/Weapon at a time. This also means, that the Weapon Cleaner will only hold 1 Slot OR 1 Item in its Cargo.
-Example: If you attached a Weapon to its Weapon slot, you can not attach a Pistol in the Pistol slot and put anything in its Cargo and so on.
+If an item can be repaired with a vanilla Weapon Cleaning Kit, it can also be repaired in the Weapon Cleaner. This rule supports compatible modded items without requiring class overrides.
 
-**How does it work?**
+## Capacity
 
-* Attach a Weapon or Pistol or put anything in its Cargo
-* Attach Cleaning Solvent
-* Attach Cleaning Patches
-* If the Item attached or in its Cargo is valid (valid = can be repaired and is either worn, damaged or badly damaged), then
-* Start the Cleaning process
-* As a result your attached Gun will be pristine and the Solvent and Patches will loose some quantity.
+Only one item can be cleaned at a time. The machine can hold one of the following:
 
+- One rifle in the rifle attachment slot
+- One pistol in the pistol attachment slot
+- One compatible item in cargo, such as a magazine
 
-[Weapon Cleaner showcase Video](https://www.youtube.com/watch?v=TpxD-9trzGY)
+Using one location prevents the other attachment and cargo locations from accepting another item.
+
+## Operation
+
+1. Place the Weapon Cleaner using its kit.
+2. Attach a rifle or pistol, or place one compatible item in its cargo.
+3. Attach Cleaning Solvent.
+4. Attach Cleaning Patches.
+5. Confirm that the item is worn, damaged, or badly damaged.
+6. Start the cleaning process.
+
+The process consumes some solvent and cleaning-patch quantity. By default, the cleaned item is restored to pristine condition; server owners can change the resulting condition with `WeaponCleanerRepairedHealth` in the [server configuration](JSON-File-explanation).
+
+[Watch the Weapon Cleaner showcase](https://www.youtube.com/watch?v=TpxD-9trzGY)
