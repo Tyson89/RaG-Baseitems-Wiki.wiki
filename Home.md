@@ -1,5 +1,3 @@
-![](https://i.postimg.cc/hGwdc8B2/Main-Title.png)
-
 # RaG Baseitems
 
 * Low-Poly Models (many self-made)
