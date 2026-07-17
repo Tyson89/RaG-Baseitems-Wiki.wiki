@@ -1,25 +1,44 @@
 # Sewing Machine
 
-The Sewing Machine repairs vanilla and modded items that can normally be repaired with a Leather Sewing Kit or Sewing Kit.
+The Sewing Machine repairs one item compatible with DayZ cloth-repair rules. This covers items normally repaired by a Sewing Kit or Leather Sewing Kit, including compatible third-party clothing.
 
 ## Requirements
 
-- Sewing Machine kit
-- Thread
-- Needle
-- Repairable item
+- Deployed Sewing Machine
+- Non-ruined sewing needle
+- Non-ruined sewing thread
+- One compatible item, either in cargo or in one clothing attachment slot
+- Machine open
+
+The machine does not require electrical power.
 
 ## Operation
 
-1. Place the Sewing Machine using its kit.
+1. Open the Sewing Machine.
 2. Attach thread and a needle.
-3. Add a worn, damaged, or badly damaged compatible item.
-4. Start the repair process.
+3. Add one compatible item.
+4. Aim at the machine and select **Repair**.
+5. Wait for the 41-second cycle.
 
-Each completed repair consumes thread and gradually damages both the needle and the Sewing Machine. When the machine reaches the damaged or badly damaged state, maintain it with the oil included in the mod.
+For each repaired item, the cycle:
 
-The Sewing Case can be used to store and organize the machine's supplies.
+- sets the item to `SewingMachineRepairedHealth`;
+- removes 15 thread quantity;
+- removes 5 needle health; and
+- removes 10 Sewing Machine health.
 
-The repaired item's resulting health level is controlled by `SewingMachineRepairedHealth` in the [server configuration](JSON-File-explanation).
+Oil a non-pristine, non-ruined machine with `rag_baseitems_oil_bottle`. The oil action consumes 50 quantity and restores the machine to pristine.
+
+The Sewing Case stores needles, thread, cushions, and oil bottles.
+
+## Key classnames
+
+```text
+rag_baseitems_sewing_machine_kit
+rag_baseitems_sewing_needle
+rag_baseitems_sewing_thread
+rag_baseitems_oil_bottle
+rag_baseitems_sewing_case
+```
 
 [Watch the Sewing Machine showcase](https://www.youtube.com/watch?v=RXspC1oLqr8)

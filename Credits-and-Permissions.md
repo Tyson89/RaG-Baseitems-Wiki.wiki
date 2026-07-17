@@ -2,10 +2,10 @@
 
 ## Credits
 
-- Lugge — general support.
-- Creep — instruction and assistance with modeling and Substance Painter, and modeling the large greenhouse.
-- Helkhiana — permission to use parts of the MSP scripts.
-- Spud from DDU — gun-wall models.
+- Lugge - general support.
+- Creep - instruction and assistance with modeling and Substance Painter, and modeling the large greenhouse.
+- Helkhiana - permission to use parts of the MSP scripts.
+- Spud from DDU - gun-wall models.
 
 ## Monetization and repacking
 

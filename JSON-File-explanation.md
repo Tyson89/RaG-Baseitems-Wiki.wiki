@@ -11,7 +11,22 @@ Boolean settings use `0` for disabled and `1` for enabled.
 > [!IMPORTANT]
 > Stop the server and back up the working file before editing it. Do not change `Version`, rename keys, or change the internal `Item` identifiers. Validate the JSON before restarting the server.
 
-## Complete default configuration
+## Supplied server configuration
+
+The JSON below matches the server file supplied for this wiki update. It is a valid complete schema example, but it is **not** the current source's factory-default output.
+
+The current source defaults differ in these places:
+
+| Setting | Source default | Supplied file |
+| --- | ---: | ---: |
+| `RepairStationRepairedHealth` | `1` | `0` |
+| `SewingMachineRepairedHealth` | `1` | `0` |
+| `DisableDamage` | `0` | `1` |
+| `EnableWeaponCleanerSound` | `1` | `0` |
+| `EnableXmasTreeGifts` | `0` | `1` |
+| `XmasTreeMaxGiftsAmount` | `7` | `6` |
+
+The supplied Christmas reward arrays are also customized. Existing server files are loaded as-is; source defaults matter mainly when generating a new configuration or adding a missing field.
 
 ```json
 {
@@ -233,31 +248,31 @@ Boolean settings use `0` for disabled and `1` for enabled.
 
 Repair-result settings use this condition scale: `0` pristine, `1` worn, `2` damaged, `3` badly damaged, and `4` ruined.
 
-| Setting | Default | Explanation |
+| Setting | Supplied value | Explanation |
 | --- | ---: | --- |
 | `Version` | `1` | Configuration schema version. Do not edit it. |
 | `RepairStationRepairedHealth` | `0` | Resulting condition of items repaired at the Repair Station. |
 | `WeaponCleanerRepairedHealth` | `0` | Resulting condition of items repaired in the Weapon Cleaner. |
 | `SewingMachineRepairedHealth` | `0` | Resulting condition of items repaired with the Sewing Machine. |
 | `AmmoCleanerRepairedHealth` | `0` | Resulting condition of items repaired in the Ammo Cleaner. |
-| `TableSawMaxGainedWoodenPlanks` | `10` | Maximum wooden planks produced by the Table Saw. Use a value of at least `4`. |
+| `TableSawMaxGainedWoodenPlanks` | `10` | Exclusive upper bound used by the Table Saw's random output. `10` currently produces 4-9 planks. Use a value greater than `4`. |
 | `DisableDamage` | `1` | Disables damage to supported RaG Baseitems objects. |
 | `AlwaysShowProxies` | `0` | Keeps proxy attachments visible instead of hiding them when supported containers close. |
 
 ## Sounds, notifications, and car lift
 
-| Setting | Default | Explanation |
+| Setting | Supplied value | Explanation |
 | --- | ---: | --- |
 | `EnableWeaponCleanerSound` | `0` | Enables the Weapon Cleaner operating sound. |
 | `EnableTrashcanSound` | `1` | Enables the Trash Can operating sound. |
 | `EnableCarliftNotifications` | `1` | Displays in-game car-lift diagnostic results. |
 | `CarliftRepairAllAttachments` | `1` | Allows the car lift to repair all supported damaged vehicle attachments found by the diagnostic. |
 | `EnableDamageCarliftNotebook` | `1` | Damages the attached notebook after each diagnostic scan. |
-| `CarliftNotebookDamageAmount` | `10.0` | Damage applied to the notebook after each scan. Valid range: `0.0`–`250.0`. |
+| `CarliftNotebookDamageAmount` | `10.0` | Health damage applied to the notebook after each completed scan. Set `0.0` for no damage without disabling the toggle. |
 
 ## Standalone crafting and utility toggles
 
-| Setting | Default | Explanation |
+| Setting | Supplied value | Explanation |
 | --- | ---: | --- |
 | `EnableCraftDecoPumpkin` | `1` | Enables crafting a decorative pumpkin. |
 | `EnableCraftCoffeeCup` | `1` | Enables the coffee-cup crafting recipe. |
@@ -271,14 +286,14 @@ Repair-result settings use this condition scale: `0` pristine, `1` worn, `2` dam
 
 Christmas date checks use the real server date and time, not the in-game date.
 
-| Setting | Default | Explanation |
+| Setting | Supplied value | Explanation |
 | --- | ---: | --- |
 | `EnableMineChristmasTree` | `0` | Enables the Christmas Tree mining or harvesting interaction. |
 | `EnableXmasTreeGifts` | `1` | Enables gift-box spawning at the Christmas Tree on the configured date. |
 | `XmasTreeMinGiftsAmount` | `4` | Minimum gift boxes spawned at the tree. |
 | `XmasTreeMaxGiftsAmount` | `6` | Maximum gift boxes spawned at the tree. |
 | `XmasStockingsMinGiftsAmount` | `4` | Minimum items produced when a Christmas stocking is opened. |
-| `XmasStockingsMaxGiftsAmount` | `8` | Maximum items produced when a Christmas stocking is opened. |
+| `XmasStockingsMaxGiftsAmount` | `8` | Exclusive upper bound for stocking output in the current code; `8` produces at most 7 items. |
 | `ChristmasDay` | `24` | Real calendar day used for the Christmas event. |
 | `ChristmasMonth` | `12` | Real calendar month used for the Christmas event. |
 

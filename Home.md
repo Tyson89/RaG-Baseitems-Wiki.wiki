@@ -1,50 +1,47 @@
 # RaG Baseitems
 
-RaG Baseitems adds placeable furniture, storage, workstations, decorations, utility objects, and interactive machines to DayZ.
+RaG Baseitems adds placeable furniture, storage, workstations, decorations, powered devices, and seasonal systems to DayZ. The current source declares **355 public item classes across 23 content modules**; this wiki focuses on the items that need setup or have gameplay behavior.
 
 ## Start here
 
 - [Server setup and troubleshooting](Server-Setup-and-Troubleshooting)
 - [Server configuration](JSON-File-explanation)
+- [Key classnames](Key-Classnames)
+- [Codelock integration](Codelock-Integration)
 - [Workbench recipes](Workbench)
-- [Credits and permissions](Credits-and-Permissions)
 
-## Interactive equipment
+## Workstations and utilities
 
-| Equipment | Purpose |
+| System | What it does |
 | --- | --- |
-| [Car lift](Carlift) | Diagnose and repair supported vehicles. |
-| [Coffee machine](Coffee-Machine) | Grind beans and brew coffee or espresso. |
-| [Sewing machine](Sewing-Machine) | Repair items supported by vanilla sewing kits. |
-| [Smoker](Smoker) | Smoke meat and fish using wooden sticks. |
-| [Weapon cleaner](Weapon-Cleaner) | Repair weapons, magazines, and other compatible items. |
-| [Workbench](Workbench) | Craft storage, decorations, tools, and utility objects. |
+| [Car lift](Carlift) | Raises, scans, and repairs supported vehicles. |
+| [Repair Station](Repair-Station) | Repairs one whetstone-compatible item using a Grindstone. |
+| [Weapon Cleaner](Weapon-Cleaner) | Repairs one weapon-cleaning-kit-compatible item. |
+| [Ammo Cleaner](Ammo-Cleaner) | Repairs one ammunition stack using disinfectant and power. |
+| [Sewing Machine](Sewing-Machine) | Repairs one compatible clothing item using thread and a needle. |
+| [Table Saw](Table-Saw) | Converts wooden logs into planks. |
+| [Workbench](Workbench) | Crafts crates, utilities, decorations, and electrical items. |
+| [Coffee system](Coffee-Machine) | Grinds beans and brews coffee or espresso. |
+| [Smoker](Smoker) | Dries meat and fish with wooden-stick fuel. |
+| [Solar Panel](Solar-Panel) | Powers devices by day and uses an attached truck battery at night. |
 
-## Highlights
+## More interactive systems
 
-- Optimized low-poly models, many created specifically for the mod.
-- Models use up to six levels of detail.
-- Proxy attachments can be hidden when containers are closed.
-- Custom opening and closing sounds.
-- Royalty-free music for the gramophone.
-- Lantern light is visible only at night.
-- Openable objects close automatically after a server restart.
-- Openable objects can be secured with a Codelock.
-- Dedicated Codelock settings for server owners.
-- Support for DayZ's `disableContainerDamage` server setting.
-- Most objects are placed with kits; other objects are crafted at the Workbench.
+- [Sleeping Bags](Sleeping-Bags)
+- [Christmas Event](Christmas-Event)
+- [Other Interactive Items](Other-Interactive-Items): Magazine Pump, Beer Barrel, Trash Can, TV, gramophone, lights, doorbell, paintable wall art, carpets, and more.
 
-## Basic materials
+## Content categories
 
-- **Small metal sheets:** combine a hacksaw with a metal plate.
-- **Small plastic sheets:** combine pliers with any supported plastic item.
+The source also includes cabinets, drawers, chests, lockers, safes, fridges, wooden shelves, gun walls, medical storage, shelters, greenhouses, garden objects, plants, wall pictures, summer items, Christmas items, and static building props.
 
-## Dependency
+Most large objects are deployed from a `_kit` classname. Workbench outputs and small placeable objects may use their final classname directly. See [Key classnames](Key-Classnames) before editing `types.xml` or trader files.
 
-**RaG Core is required.** It is the shared dependency for all RaG mods and includes the Liquid Framework used by RaG Baseitems. See the [RaG Core configuration reference](https://github.com/Tyson89/RaG_Core_Wiki/wiki/Server-Configuration) for its logging settings.
+## Required dependency
 
-## Community and support
+**RaG Core is required.** It provides the shared configuration, logging, RPC, and liquid systems used by RaG Baseitems. A separate RaG Liquid Framework installation is obsolete and must not be added.
 
+- [RaG Core wiki](https://github.com/Tyson89/RaG_Core_Wiki/wiki)
 - [Discord](https://discord.gg/MRfe4c9h3x)
 - [Ko-fi](https://ko-fi.com/rag_tyson)
 - [Patreon](https://patreon.com/RaGTyson)

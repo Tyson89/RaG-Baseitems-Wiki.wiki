@@ -1,37 +1,70 @@
 # Server Setup and Troubleshooting
 
-## Required dependency
+## Required mods and load order
 
-[RaG Core](https://github.com/Tyson89/RaG_Core_Wiki/wiki) is required for RaG Baseitems and all other RaG mods. It includes the Liquid Framework, so a separate Liquid Framework installation is no longer required.
+[RaG Core](https://github.com/Tyson89/RaG_Core_Wiki/wiki) is a hard dependency. Load Core before Baseitems on both the server and every client.
+
+```text
+@RaG_Core;@RaG_Baseitems
+```
+
+Use the actual folder names installed on your host. Do not install the old standalone Liquid Framework; its functionality is in RaG Core.
+
+## First start
+
+1. Start the server once with both mods loaded.
+2. Stop it cleanly.
+3. Confirm this file exists under the active server profile:
+
+   ```text
+   RaG_Core/Configs/RaG_Baseitems/RaG_Baseitems.json
+   ```
+
+4. Edit it only while the server is stopped, validate the JSON, and restart.
+
+RaG Baseitems registers its configuration through RaG Core and sends it to clients when they connect. See [Server Configuration](JSON-File-explanation).
+
+## Economy and trader files
+
+Use [Key Classnames](Key-Classnames) as the starting point. For placeable furniture, spawn or sell the `_kit` in most cases. Adding both a kit and its deployed object to the economy usually creates duplicate or bypassed placement behavior.
+
+The source contains 355 public classes, including color variants and deployed forms. Do not bulk-add every public class to `types.xml`.
 
 ## Container damage on PVE servers
 
-RaG Baseitems respects the following DayZ server setting:
+RaG Baseitems respects DayZ's server setting:
 
 ```c
 disableContainerDamage = 1;
 ```
 
-When enabled in `serverDZ.cfg`, RaG Baseitems containers are included in the container-damage restriction.
+The mod also has its own `DisableDamage` setting. The DayZ setting covers container damage; the mod setting applies to supported RaG Baseitems base classes. Use the mod setting only when you intentionally want the broader behavior.
 
 ## Placement problems
 
-If players cannot place items correctly:
+If players cannot place kits where your server rules allow:
 
-1. Open `serverDZ.cfg`.
-2. Confirm that gameplay-file loading is enabled:
+1. Confirm `enableCfgGameplayFile = 1;` in `serverDZ.cfg`.
+2. Open the active `cfggameplay.json`.
+3. Review the `HologramData` collision and clipping checks.
+4. Validate the file and restart the server.
 
-   ```c
-   enableCfgGameplayFile = 1;
-   ```
+This changes placement rules server-wide. Do not disable every collision check blindly.
 
-3. Open `cfggameplay.json`.
-4. Find the `HologramData` section.
-5. Confirm that the relevant collision and clipping checks are disabled for your intended placement rules.
-6. Validate the JSON and restart the server.
+## Codelock
 
-## Configuration changes
+Codelock support is conditional: its actions and separate raid configuration load only when the Codelock mod is present. See [Codelock Integration](Codelock-Integration).
 
-Use the [server-configuration reference](JSON-File-explanation) for repair health, Workbench recipes, car-lift behavior, sounds, and Christmas events.
+## Common failures
 
-Always back up a working configuration before editing it. A malformed JSON file can prevent settings from loading.
+| Symptom | Likely cause |
+| --- | --- |
+| Server or client script error at startup | RaG Core missing, outdated, or loaded after Baseitems. |
+| Configuration does not change behavior | Wrong profile folder, malformed JSON, or server not restarted. |
+| Workbench action is missing | Blueprint not attached, hammer missing, recipe disabled, or materials below the exact threshold. |
+| Powered machine will not start | No compatible power connection, required attachment missing, or machine/item ruined. |
+| Solar Panel does not supply power | It is under a roof, it is night without a usable truck battery, or the downstream device is off. |
+| Codelock action is missing | Codelock is not loaded, attachment is disabled, or the target must be open first. |
+| Car lift scan fails on one modded vehicle | That vehicle's damage zones or attachments are configured incompatibly. |
+
+For detailed diagnostics, enable RaG Core debug logging temporarily and reproduce the problem. Disable verbose logging again after collecting the relevant entries.

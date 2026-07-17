@@ -1,37 +1,45 @@
 # Car Lift
 
-The car lift diagnoses damaged vehicle attachments and components, then allows the vehicle to be repaired while it remains raised.
+The Car Lift raises a supported vehicle, scans its damage system, and repairs damage found by that scan.
 
 ## Requirements
 
-- Car-lift kit
-- Cable reel
-- Connected power source
-- Notebook
-- Supported vehicle
+- Car Lift kit or static Car Lift kit
+- Cable Reel and compatible power source for the powered version
+- Open, non-ruined `rag_baseitems_notebook`
+- Supported vehicle parked on the platform
 
 ## Operation
 
-1. Place the car lift using its kit.
-2. Connect the car lift to a power source using a cable reel.
-3. Attach the notebook to the car lift.
-4. Drive the vehicle onto the platform and park it.
-5. Use the control at the front of the lift to raise the vehicle.
-6. Start the diagnostic process from the notebook.
-7. Review the in-game notification containing the diagnostic results.
-8. If damage was found, use the notebook to repair the vehicle.
-9. Lower the vehicle when the work is complete.
+1. Deploy the lift and connect power if required.
+2. Attach and open the notebook.
+3. Park the vehicle on the platform and stop the engine.
+4. Use the front control to raise the lift.
+5. Aim at the notebook and start the scan.
+6. Wait 17 seconds for the diagnostic.
+7. Review the notification, then use the notebook's repair action if damage was found.
+8. Lower the vehicle when finished.
 
 ## Diagnostic rules
 
-- A repair can only be started after a diagnostic scan finds damage.
-- Repairing does not damage the notebook.
-- Each diagnostic scan can damage the notebook when that behavior is enabled in the [server configuration](JSON-File-explanation).
-- A full-health notebook supports up to five scans under the documented behavior.
-- Lowering the vehicle invalidates the current diagnostic. Raise and scan the vehicle again before another repair.
+- The lift must be raised, powered, and not already scanning.
+- Repair is available only after a completed scan finds repairable damage.
+- A scan can damage the notebook when `EnableDamageCarliftNotebook` is enabled.
+- `CarliftNotebookDamageAmount` is applied per scan; repair itself does not damage the notebook.
+- Lowering or changing the vehicle invalidates the prior diagnostic.
+- `CarliftRepairAllAttachments` controls whether compatible damaged attachments are included.
+- `EnableCarliftNotifications` controls the player-facing result messages.
 
-## Vehicle compatibility
+## Compatibility
 
-The lift has been tested with vanilla vehicles and RaG vehicles. A modded vehicle with incorrectly configured damage systems can produce null-pointer errors or incomplete results. Compatibility with every third-party vehicle cannot be guaranteed.
+The scan reads the vehicle, its damage zones, and optionally its attachments. Vanilla vehicles and correctly configured modded vehicles work. A third-party vehicle with missing or malformed damage zones can return an incomplete result or an error; the lift cannot compensate for broken vehicle configuration.
+
+## Key classnames
+
+```text
+rag_baseitems_carlift_kit
+rag_baseitems_carlift_static_kit
+rag_baseitems_notebook
+```
 
 [Watch the car-lift showcase](https://www.youtube.com/watch?v=XseV4CR7qK8)

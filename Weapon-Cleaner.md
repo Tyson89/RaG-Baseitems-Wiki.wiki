@@ -1,30 +1,39 @@
 # Weapon Cleaner
 
-The Weapon Cleaner repairs weapons, magazines, and other items supported by the vanilla Weapon Cleaning Kit.
+The Weapon Cleaner repairs one item that DayZ considers compatible with a Weapon Cleaning Kit.
 
-## Compatibility
+## Capacity and compatibility
 
-If an item can be repaired with a vanilla Weapon Cleaning Kit, it can also be repaired in the Weapon Cleaner. This rule supports compatible modded items without requiring class overrides.
+Use exactly one of these locations:
 
-## Capacity
+- one rifle attachment;
+- one pistol attachment; or
+- one compatible cargo item, such as a magazine.
 
-Only one item can be cleaned at a time. The machine can hold one of the following:
+An item that is not configured for vanilla weapon-kit repair will not work, even if it looks like a weapon part.
 
-- One rifle in the rifle attachment slot
-- One pistol in the pistol attachment slot
-- One compatible item in cargo, such as a magazine
+## Requirements
 
-Using one location prevents the other attachment and cargo locations from accepting another item.
+- Deployed Weapon Cleaner
+- Cleaning Solvent with at least 20 quantity
+- Cleaning Patches with at least 20 quantity
+- One non-ruined compatible item
 
 ## Operation
 
-1. Place the Weapon Cleaner using its kit.
-2. Attach a rifle or pistol, or place one compatible item in its cargo.
-3. Attach Cleaning Solvent.
-4. Attach Cleaning Patches.
-5. Confirm that the item is worn, damaged, or badly damaged.
-6. Start the cleaning process.
+1. Open the Weapon Cleaner.
+2. Attach Cleaning Solvent and Cleaning Patches.
+3. Add one compatible item.
+4. Start the 26-second cleaning action.
 
-The process consumes some solvent and cleaning-patch quantity. By default, the cleaned item is restored to pristine condition; server owners can change the resulting condition with `WeaponCleanerRepairedHealth` in the [server configuration](JSON-File-explanation).
+A completed cycle consumes 20 solvent and 20 patch quantity and sets the item to `WeaponCleanerRepairedHealth`. `EnableWeaponCleanerSound` controls only the operating sound.
+
+## Key classnames
+
+```text
+rag_baseitems_weapon_cleaner_kit
+rag_baseitems_weapon_solvent
+rag_baseitems_cleaning_patches
+```
 
 [Watch the Weapon Cleaner showcase](https://www.youtube.com/watch?v=TpxD-9trzGY)

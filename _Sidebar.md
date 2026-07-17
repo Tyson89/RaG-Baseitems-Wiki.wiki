@@ -1,18 +1,29 @@
 ## RaG Baseitems
 
 - [Home](Home)
-- [Server setup and troubleshooting](Server-Setup-and-Troubleshooting)
+- [Server setup](Server-Setup-and-Troubleshooting)
 - [Server configuration](JSON-File-explanation)
-- [RaG Core configuration](https://github.com/Tyson89/RaG_Core_Wiki/wiki/Server-Configuration)
+- [Key classnames](Key-Classnames)
+- [Codelock integration](Codelock-Integration)
 
-### Equipment
+### Workstations
 
 - [Car lift](Carlift)
-- [Coffee machine](Coffee-Machine)
-- [Sewing machine](Sewing-Machine)
-- [Smoker](Smoker)
-- [Weapon cleaner](Weapon-Cleaner)
+- [Repair Station](Repair-Station)
+- [Weapon Cleaner](Weapon-Cleaner)
+- [Ammo Cleaner](Ammo-Cleaner)
+- [Sewing Machine](Sewing-Machine)
+- [Table Saw](Table-Saw)
 - [Workbench recipes](Workbench)
+
+### Other systems
+
+- [Coffee system](Coffee-Machine)
+- [Smoker](Smoker)
+- [Solar Panel](Solar-Panel)
+- [Sleeping Bags](Sleeping-Bags)
+- [Christmas Event](Christmas-Event)
+- [Other interactive items](Other-Interactive-Items)
 
 ### Project
 
@@ -22,5 +33,6 @@
 
 ### Other RaG wikis
 
+- [RaG Core](https://github.com/Tyson89/RaG_Core_Wiki/wiki)
 - [RaG BaseBuilding](https://github.com/Tyson89/RaG_BaseBuilding_Wiki/wiki)
 - [RaG Immersive Vehicles](https://github.com/Tyson89/RaG-Immersive-Vehicles-Wiki/wiki)
